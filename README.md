@@ -213,19 +213,7 @@ Required columns:
 
 ---
 
-## Future Enhancements
-
-- Multi-store forecasting
-- Weather-based demand prediction
-- Seasonal forecasting
-- Email notifications
-- Cloud deployment
-- REST API integration
-- Sales dashboard
-- Automated report generation
-
----
 
 ## Author
 
-Developed as a Final Year B.Tech Machine Learning Project.
+Geetha Varshini Moganti.
